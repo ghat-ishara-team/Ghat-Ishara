@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-30T04:08:39.156473+00:00",
+  "checked_at_utc": "2026-11-30T16:06:23.861759+00:00",
   "monitoring_health": "stale",
   "storm_state_is_current": false,
   "mode": "storm_30min",
@@ -8,10 +8,10 @@
   "threshold_configured": true,
   "rain_trigger_threshold_30min_mm": 10.0,
   "latest_observation_start_utc": "2026-11-29T17:30:00+00:00",
-  "observation_age_hours": 10.14,
+  "observation_age_hours": 22.11,
   "data_fresh": false,
   "new_observations": 0,
-  "stored_observations": 66,
+  "stored_observations": 54,
   "backlog_before": 0,
   "backlog_processed": 0,
   "backlog_remaining": 0,
@@ -31,9 +31,9 @@
     },
     "72h": {
       "complete": false,
-      "observations": 66,
+      "observations": 54,
       "required": 144,
-      "missing": 78
+      "missing": 90
     }
   },
   "full_pipeline_attempted": false,
@@ -44,7 +44,7 @@
   "pipeline_result": null,
   "last_successful_full_run_utc": "2026-11-29T22:52:15.356167+00:00",
   "errors": [
-    "monitoring: 404 Client Error: Not Found for url: https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L3/GPM_3IMERGHHE.07/2026/334/"
+    "monitoring: HTTPSConnectionPool(host='gpm1.gesdisc.eosdis.nasa.gov', port=443): Max retries exceeded with url: /data/GPM_L3/GPM_3IMERGHHE.07/2026/334/ (Caused by NewConnectionError(\"HTTPSConnection(host='gpm1.gesdisc.eosdis.nasa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
   ],
   "warning": "Observed IMERG Early Run; not a forecast or validated landslide warning"
 }
