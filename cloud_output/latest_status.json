@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-01T06:48:19.326050+00:00",
+  "checked_at_utc": "2026-12-02T04:19:26.984885+00:00",
   "monitoring_health": "stale",
   "storm_state_is_current": false,
   "mode": "storm_30min",
@@ -8,10 +8,10 @@
   "threshold_configured": true,
   "rain_trigger_threshold_30min_mm": 10.0,
   "latest_observation_start_utc": "2026-11-29T17:30:00+00:00",
-  "observation_age_hours": 36.81,
+  "observation_age_hours": 58.32,
   "data_fresh": false,
   "new_observations": 0,
-  "stored_observations": 45,
+  "stored_observations": 18,
   "backlog_before": 0,
   "backlog_processed": 0,
   "backlog_remaining": 0,
@@ -25,15 +25,15 @@
     },
     "24h": {
       "complete": false,
-      "observations": 29,
+      "observations": 18,
       "required": 48,
-      "missing": 19
+      "missing": 30
     },
     "72h": {
       "complete": false,
-      "observations": 45,
+      "observations": 18,
       "required": 144,
-      "missing": 99
+      "missing": 126
     }
   },
   "full_pipeline_attempted": true,
@@ -44,8 +44,8 @@
   "pipeline_result": null,
   "last_successful_full_run_utc": "2026-11-29T22:52:15.356167+00:00",
   "errors": [
-    "monitoring: 404 Client Error: Not Found for url: https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L3/GPM_3IMERGHHE.07/2026/335/",
-    "full_pipeline: NASA download/discovery failures: Archive 2026-11-30: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); Archive 2026-12-01: 404 Client Error: Not Found for url: https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L3/GPM_3IMERGHHE.07/2026/335/"
+    "monitoring: 404 Client Error: Not Found for url: https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L3/GPM_3IMERGHHE.07/2026/336/",
+    "full_pipeline: NASA download/discovery failures: Archive 2026-12-02: 404 Client Error: Not Found for url: https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L3/GPM_3IMERGHHE.07/2026/336/"
   ],
   "warning": "Observed IMERG Early Run; not a forecast or validated landslide warning"
 }
