@@ -1,41 +1,22 @@
 {
-  "checked_at_utc": "2026-12-02T04:19:26.984885+00:00",
-  "monitoring_health": "stale",
+  "checked_at_utc": "2026-12-03T04:15:53.965293+00:00",
+  "monitoring_health": "unavailable",
   "storm_state_is_current": false,
   "mode": "storm_30min",
   "monsoon": false,
   "storm_active": true,
   "threshold_configured": true,
   "rain_trigger_threshold_30min_mm": 10.0,
-  "latest_observation_start_utc": "2026-11-29T17:30:00+00:00",
-  "observation_age_hours": 58.32,
+  "latest_observation_start_utc": null,
+  "observation_age_hours": null,
   "data_fresh": false,
   "new_observations": 0,
-  "stored_observations": 18,
+  "stored_observations": 0,
   "backlog_before": 0,
   "backlog_processed": 0,
   "backlog_remaining": 0,
   "failed_observations": 0,
-  "rainfall_windows": {
-    "4h": {
-      "complete": true,
-      "observations": 8,
-      "required": 8,
-      "max_mm": 41.125
-    },
-    "24h": {
-      "complete": false,
-      "observations": 18,
-      "required": 48,
-      "missing": 30
-    },
-    "72h": {
-      "complete": false,
-      "observations": 18,
-      "required": 144,
-      "missing": 126
-    }
-  },
+  "rainfall_windows": {},
   "full_pipeline_attempted": true,
   "full_pipeline_succeeded": false,
   "pending_full_processing": false,
@@ -44,8 +25,8 @@
   "pipeline_result": null,
   "last_successful_full_run_utc": "2026-11-29T22:52:15.356167+00:00",
   "errors": [
-    "monitoring: 404 Client Error: Not Found for url: https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L3/GPM_3IMERGHHE.07/2026/336/",
-    "full_pipeline: NASA download/discovery failures: Archive 2026-12-02: 404 Client Error: Not Found for url: https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L3/GPM_3IMERGHHE.07/2026/336/"
+    "monitoring: 404 Client Error: Not Found for url: https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L3/GPM_3IMERGHHE.07/2026/337/",
+    "full_pipeline: NASA download/discovery failures: Archive 2026-12-03: 404 Client Error: Not Found for url: https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L3/GPM_3IMERGHHE.07/2026/337/"
   ],
   "warning": "Observed IMERG Early Run; not a forecast or validated landslide warning"
 }
