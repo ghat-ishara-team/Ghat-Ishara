@@ -1,9 +1,9 @@
 {
-  "last_storm_evaluated_utc": "2026-12-07T05:30:00+00:00",
-  "pending_full_processing": true,
-  "full_pipeline_retry_pending": true,
-  "last_full_run_local_date": "2026-12-07",
-  "last_full_run_utc": "2026-12-06T19:14:29.551400+00:00",
+  "last_storm_evaluated_utc": "2026-12-08T05:30:00+00:00",
+  "pending_full_processing": false,
+  "full_pipeline_retry_pending": false,
+  "last_full_run_local_date": "2026-12-08",
+  "last_full_run_utc": "2026-12-08T10:50:55.602165+00:00",
   "storm_active": false,
   "consecutive_dry_observations": 0
 }
