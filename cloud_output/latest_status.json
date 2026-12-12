@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-11T21:21:58.481777+00:00",
+  "checked_at_utc": "2026-12-12T11:28:28.097661+00:00",
   "monitoring_health": "current",
   "storm_state_is_current": true,
   "mode": "nonmonsoon_daily",
@@ -7,8 +7,8 @@
   "storm_active": false,
   "threshold_configured": true,
   "rain_trigger_threshold_30min_mm": 10.0,
-  "latest_observation_start_utc": "2026-12-11T16:30:00+00:00",
-  "observation_age_hours": 4.37,
+  "latest_observation_start_utc": "2026-12-12T06:30:00+00:00",
+  "observation_age_hours": 4.47,
   "data_fresh": true,
   "new_observations": 12,
   "stored_observations": 39,
@@ -25,9 +25,9 @@
     },
     "24h": {
       "complete": false,
-      "observations": 9,
+      "observations": 18,
       "required": 48,
-      "missing": 39
+      "missing": 30
     },
     "72h": {
       "complete": false,
@@ -36,23 +36,12 @@
       "missing": 105
     }
   },
-  "full_pipeline_attempted": true,
-  "full_pipeline_succeeded": true,
-  "pending_full_processing": false,
+  "full_pipeline_attempted": false,
+  "full_pipeline_succeeded": false,
+  "pending_full_processing": true,
   "full_pipeline_retry_pending": false,
-  "full_pipeline_backlog_remaining": 0,
-  "pipeline_result": {
-    "processed_successfully": 12,
-    "processing_failed": 0,
-    "completed": true,
-    "download_result": {
-      "download_enabled": true,
-      "discovered": 7,
-      "pending": 0,
-      "selected": 0,
-      "downloaded": 0
-    }
-  },
+  "full_pipeline_backlog_remaining": null,
+  "pipeline_result": null,
   "last_successful_full_run_utc": "2026-12-11T21:21:58.481777+00:00",
   "errors": [],
   "warning": "Observed IMERG Early Run; not a forecast or validated landslide warning"
