@@ -1,20 +1,20 @@
 {
-  "checked_at_utc": "2026-12-19T17:51:39.958052+00:00",
-  "monitoring_health": "current",
-  "storm_state_is_current": true,
+  "checked_at_utc": "2026-12-19T21:11:08.754626+00:00",
+  "monitoring_health": "stale",
+  "storm_state_is_current": false,
   "mode": "nonmonsoon_daily",
   "monsoon": false,
   "storm_active": false,
   "threshold_configured": true,
   "rain_trigger_threshold_30min_mm": 10.0,
   "latest_observation_start_utc": "2026-12-19T12:30:00+00:00",
-  "observation_age_hours": 4.86,
-  "data_fresh": true,
-  "new_observations": 12,
-  "stored_observations": 60,
-  "backlog_before": 90,
-  "backlog_processed": 12,
-  "backlog_remaining": 78,
+  "observation_age_hours": 8.19,
+  "data_fresh": false,
+  "new_observations": 0,
+  "stored_observations": 54,
+  "backlog_before": 0,
+  "backlog_processed": 0,
+  "backlog_remaining": 0,
   "failed_observations": 0,
   "rainfall_windows": {
     "4h": {
@@ -31,18 +31,21 @@
     },
     "72h": {
       "complete": false,
-      "observations": 60,
+      "observations": 54,
       "required": 144,
-      "missing": 84
+      "missing": 90
     }
   },
-  "full_pipeline_attempted": false,
+  "full_pipeline_attempted": true,
   "full_pipeline_succeeded": false,
   "pending_full_processing": true,
-  "full_pipeline_retry_pending": false,
+  "full_pipeline_retry_pending": true,
   "full_pipeline_backlog_remaining": null,
   "pipeline_result": null,
   "last_successful_full_run_utc": "2026-12-18T21:52:49.919272+00:00",
-  "errors": [],
+  "errors": [
+    "monitoring: HTTPSConnectionPool(host='gpm1.gesdisc.eosdis.nasa.gov', port=443): Max retries exceeded with url: /data/GPM_L3/GPM_3IMERGHHE.07/2026/353/ (Caused by NewConnectionError(\"HTTPSConnection(host='gpm1.gesdisc.eosdis.nasa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+    "full_pipeline: NASA download/discovery failures: Archive 2026-12-19: HTTPSConnectionPool(host='gpm1.gesdisc.eosdis.nasa.gov', port=443): Read timed out. (read timeout=45)"
+  ],
   "warning": "Observed IMERG Early Run; not a forecast or validated landslide warning"
 }
