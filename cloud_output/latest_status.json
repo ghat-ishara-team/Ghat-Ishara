@@ -1,17 +1,17 @@
 {
-  "checked_at_utc": "2026-12-21T02:37:01.198978+00:00",
-  "monitoring_health": "current",
-  "storm_state_is_current": true,
+  "checked_at_utc": "2026-12-21T09:40:07.556364+00:00",
+  "monitoring_health": "stale",
+  "storm_state_is_current": false,
   "mode": "nonmonsoon_daily",
   "monsoon": false,
   "storm_active": false,
   "threshold_configured": true,
   "rain_trigger_threshold_30min_mm": 10.0,
   "latest_observation_start_utc": "2026-12-20T18:30:00+00:00",
-  "observation_age_hours": 7.62,
-  "data_fresh": true,
+  "observation_age_hours": 14.67,
+  "data_fresh": false,
   "new_observations": 0,
-  "stored_observations": 88,
+  "stored_observations": 79,
   "backlog_before": 0,
   "backlog_processed": 0,
   "backlog_remaining": 0,
@@ -31,9 +31,9 @@
     },
     "72h": {
       "complete": false,
-      "observations": 88,
+      "observations": 79,
       "required": 144,
-      "missing": 56
+      "missing": 65
     }
   },
   "full_pipeline_attempted": false,
@@ -44,7 +44,7 @@
   "pipeline_result": null,
   "last_successful_full_run_utc": "2026-12-20T19:59:04.535619+00:00",
   "errors": [
-    "monitoring: 404 Client Error: Not Found for url: https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L3/GPM_3IMERGHHE.07/2026/355/"
+    "monitoring: HTTPSConnectionPool(host='gpm1.gesdisc.eosdis.nasa.gov', port=443): Read timed out. (read timeout=45)"
   ],
   "warning": "Observed IMERG Early Run; not a forecast or validated landslide warning"
 }
