@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T09:03:05.232306+00:00",
+  "checked_at_utc": "2026-12-23T16:30:37.813134+00:00",
   "monitoring_health": "current",
   "storm_state_is_current": true,
   "mode": "nonmonsoon_daily",
@@ -7,21 +7,21 @@
   "storm_active": false,
   "threshold_configured": true,
   "rain_trigger_threshold_30min_mm": 10.0,
-  "latest_observation_start_utc": "2026-12-23T03:30:00+00:00",
-  "observation_age_hours": 5.05,
+  "latest_observation_start_utc": "2026-12-23T11:30:00+00:00",
+  "observation_age_hours": 4.51,
   "data_fresh": true,
   "new_observations": 12,
-  "stored_observations": 53,
-  "backlog_before": 96,
+  "stored_observations": 50,
+  "backlog_before": 100,
   "backlog_processed": 12,
-  "backlog_remaining": 84,
+  "backlog_remaining": 88,
   "failed_observations": 0,
   "rainfall_windows": {
     "4h": {
       "complete": true,
       "observations": 8,
       "required": 8,
-      "max_mm": 0.0
+      "max_mm": 0.20499999821186066
     },
     "24h": {
       "complete": false,
@@ -31,9 +31,9 @@
     },
     "72h": {
       "complete": false,
-      "observations": 53,
+      "observations": 50,
       "required": 144,
-      "missing": 91
+      "missing": 94
     }
   },
   "full_pipeline_attempted": false,
