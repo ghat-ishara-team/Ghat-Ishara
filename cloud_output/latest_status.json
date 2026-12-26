@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-26T19:40:31.150011+00:00",
+  "checked_at_utc": "2026-12-26T23:36:52.378026+00:00",
   "monitoring_health": "stale",
   "storm_state_is_current": false,
   "mode": "nonmonsoon_daily",
@@ -8,10 +8,10 @@
   "threshold_configured": true,
   "rain_trigger_threshold_30min_mm": 10.0,
   "latest_observation_start_utc": "2026-12-26T09:30:00+00:00",
-  "observation_age_hours": 9.68,
+  "observation_age_hours": 13.61,
   "data_fresh": false,
   "new_observations": 0,
-  "stored_observations": 74,
+  "stored_observations": 72,
   "backlog_before": 0,
   "backlog_processed": 0,
   "backlog_remaining": 0,
@@ -31,31 +31,20 @@
     },
     "72h": {
       "complete": false,
-      "observations": 74,
+      "observations": 72,
       "required": 144,
-      "missing": 70
+      "missing": 72
     }
   },
-  "full_pipeline_attempted": true,
-  "full_pipeline_succeeded": true,
+  "full_pipeline_attempted": false,
+  "full_pipeline_succeeded": false,
   "pending_full_processing": false,
   "full_pipeline_retry_pending": false,
-  "full_pipeline_backlog_remaining": 0,
-  "pipeline_result": {
-    "processed_successfully": 6,
-    "processing_failed": 0,
-    "completed": true,
-    "download_result": {
-      "download_enabled": true,
-      "discovered": 6,
-      "pending": 6,
-      "selected": 6,
-      "downloaded": 6
-    }
-  },
+  "full_pipeline_backlog_remaining": null,
+  "pipeline_result": null,
   "last_successful_full_run_utc": "2026-12-26T19:40:31.150011+00:00",
   "errors": [
-    "monitoring: HTTPSConnectionPool(host='gpm1.gesdisc.eosdis.nasa.gov', port=443): Max retries exceeded with url: /data/GPM_L3/GPM_3IMERGHHE.07/2026/358/ (Caused by NewConnectionError(\"HTTPSConnection(host='gpm1.gesdisc.eosdis.nasa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    "monitoring: HTTPSConnectionPool(host='urs.earthdata.nasa.gov', port=443): Max retries exceeded with url: /api/users/find_or_create_token (Caused by NewConnectionError(\"HTTPSConnection(host='urs.earthdata.nasa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
   ],
   "warning": "Observed IMERG Early Run; not a forecast or validated landslide warning"
 }
