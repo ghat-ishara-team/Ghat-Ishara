@@ -1,6 +1,6 @@
 {
-  "last_storm_evaluated_utc": "2026-12-26T09:30:00+00:00",
-  "pending_full_processing": false,
+  "last_storm_evaluated_utc": "2026-12-27T04:30:00+00:00",
+  "pending_full_processing": true,
   "full_pipeline_retry_pending": false,
   "last_full_run_local_date": "2026-12-27",
   "last_full_run_utc": "2026-12-26T19:40:31.150011+00:00",
